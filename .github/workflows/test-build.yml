@@ -1,5 +1,7 @@
 name: Test deployment
 
+permissions: {}
+
 on:
   pull_request:
     branches:
